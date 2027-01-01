@@ -1,210 +1,253 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#ffd5e8">
-<title>Happy Birthday Priyanshi ♡</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIP Pink Birthday Surprise 💗</title>
+
 <style>
-:root{--pink:#ff6fae;--deep:#a83b72;--ink:#63324e;--cream:#fff8fc}
-*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;color:var(--ink);background:linear-gradient(135deg,#ffe3f0,#fff4fa 48%,#fce0ff);overflow-x:hidden}
-a{color:inherit} .wrap{width:min(1080px,92%);margin:auto}
-nav{position:sticky;top:0;z-index:5;background:#fff9f0cc;backdrop-filter:blur(12px);border-bottom:1px solid #f6c8dc}
-.navin{display:flex;justify-content:space-between;align-items:center;padding:12px 0;gap:12px} .brand{font-weight:900;color:var(--deep)} nav a{text-decoration:none;font-size:.88rem;margin-left:12px}
-.hero{min-height:88vh;display:grid;place-items:center;text-align:center;position:relative;padding:55px 0 70px;overflow:hidden}
-.hero:before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:#ffc1dc88;filter:blur(5px);top:8%;left:-130px}
-.hero:after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:#eacaff88;bottom:-120px;right:-100px}
-.hero-content{position:relative;z-index:1} .eyebrow{letter-spacing:3px;text-transform:uppercase;font-size:.75rem;font-weight:800;color:#bd5689}
-h1{font-size:clamp(3rem,11vw,7rem);line-height:.95;margin:18px 0;color:#d84d91;text-shadow:3px 4px 0 #fff}
-.subtitle{font-size:clamp(1rem,3vw,1.25rem);max-width:620px;margin:18px auto;line-height:1.7}
-.pills{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:22px 0} .pill{background:#fff;border:1px solid #ffd0e3;border-radius:999px;padding:9px 15px;font-size:.88rem;box-shadow:0 5px 18px #d76c9b18}
-.btn{border:0;border-radius:999px;padding:13px 21px;background:linear-gradient(110deg,#ff78b5,#c47bdf);color:white;font-weight:800;cursor:pointer;box-shadow:0 8px 22px #d75e9c44;font-size:1rem;margin:6px}
-.btn.secondary{background:white;color:#b44c80;border:1px solid #f5bad5}
-.bears{font-size:clamp(2.4rem,8vw,4.5rem);margin:15px 0;filter:drop-shadow(0 5px 0 #fff)}
-section{padding:58px 0} .section-title{text-align:center;font-size:clamp(1.8rem,5vw,2.7rem);color:#c84d89;margin:0 0 12px} .intro{text-align:center;max-width:650px;margin:0 auto 28px;line-height:1.7}
-.note{background:#ffffffbd;border:1px solid #f7c5dc;border-radius:25px;padding:25px;box-shadow:0 14px 38px #a94c7812;line-height:1.8;max-width:820px;margin:auto;text-align:center}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.shayari-card{background:#fffdfd;border:1px solid #f6c9df;border-radius:22px;padding:20px;box-shadow:0 10px 25px #a94c7810;transition:.2s}
-.shayari-card:hover{transform:translateY(-4px)} .shayari-card h3{color:#c34e88;margin:12px 0 8px} .shayari-card p{line-height:1.8;margin:0;white-space:normal} .tiny{font-size:.7rem;color:#bd79a0;letter-spacing:1px;font-weight:800}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}
-.photo{border:4px solid white;padding:0;background:white;border-radius:18px;overflow:hidden;box-shadow:0 8px 25px #8b45651a;cursor:pointer;position:relative;aspect-ratio:3/4}
-.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s} .photo:hover img{transform:scale(1.05)}
-.photo span{position:absolute;bottom:0;left:0;right:0;padding:9px;background:linear-gradient(transparent,#51233dbb);color:white;text-align:left;font-size:.78rem;font-weight:700}
-.surprise{background:linear-gradient(130deg,#f9cce3,#e8d5ff);border-radius:28px;padding:30px;text-align:center;max-width:800px;margin:auto;border:1px solid white}
-.hidden-message{display:none;background:#fff;border-radius:20px;padding:22px;margin-top:18px;line-height:1.8;animation:pop .4s ease} .hidden-message.show{display:block}
-@keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
-.music{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;background:#fff9;border:1px solid #f6c9df;border-radius:22px;padding:18px}
-footer{text-align:center;padding:30px 10px 45px;color:#9c5c7b} .sparkle{position:fixed;pointer-events:none;z-index:10;animation:fall 2.8s linear forwards;font-size:20px}
-@keyframes fall{from{transform:translateY(-30px) rotate(0);opacity:1}to{transform:translateY(105vh) rotate(260deg);opacity:0}}
-.modal{display:none;position:fixed;inset:0;background:#2d1029e8;z-index:20;place-items:center;padding:20px} .modal.open{display:grid} .modal img{max-width:95vw;max-height:85vh;border-radius:16px;border:4px solid white} .close{position:absolute;top:16px;right:20px;background:white;border:0;border-radius:50%;width:42px;height:42px;font-size:22px;cursor:pointer}
-@media(max-width:560px){nav a{margin-left:7px;font-size:.78rem}.navlinks{display:flex;flex-wrap:wrap;justify-content:flex-end}.hero{min-height:80vh}section{padding:43px 0}}
-.cover { width:100%; height:100%; display:grid; place-content:center; text-align:center; font-size:65px; background:linear-gradient(135deg,#ffb8d8,#e8caff); color:white; }
-.cover small { font-size:14px; font-weight:bold; }
-.photo { min-height:190px; }
-#memoryModal { z-index:100; }
-#memoryImage { width:auto; height:auto; max-width:85vw; max-height:65vh; object-fit:contain; }
-/* VIP pink luxury design */
-.vip-wish,.vip-shayari{background:linear-gradient(145deg,#ffe0ef,#fff7fc,#f4ddff);position:relative}
-.vip-heading{text-align:center;font-size:12px;letter-spacing:4px;font-weight:900;color:#c04483;margin-bottom:15px}
-.vip-title{background:linear-gradient(90deg,#ed4f9a,#a65bd1,#ed4f9a);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-weight:950}
-.wish-box{max-width:780px;margin:25px auto;padding:35px 25px;border:2px solid #fff;border-radius:30px;background:linear-gradient(145deg,#fff,#fff0f8);box-shadow:0 15px 45px #d75b9630,inset 0 0 20px #ffc5e333;text-align:center;line-height:2}
-.wish-box h2{color:#d34d91;font-size:25px}
-.wish-box p{color:#75405c;font-size:16px}
-.wish-box b{color:#d33d88}
-.wish-decoration{font-size:28px;margin:15px}
-.wish-sign{font-weight:900;color:#bd4b87;margin-top:20px}
-.vip-card{background:linear-gradient(145deg,#fff,#fff0f7);border:1px solid #ffc0dc;border-radius:25px;box-shadow:0 10px 30px #d65c971c;padding:24px;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s}
-.vip-card:before{content:"♡";position:absolute;right:13px;top:8px;font-size:28px;color:#ffd0e5}
-.vip-card:hover{transform:translateY(-7px);box-shadow:0 16px 35px #d65c9740}
-.vip-card h3{color:#d34d91;font-size:21px}
-.vip-card .tiny{color:#bc5790;letter-spacing:2px}
-.vip-card p{color:#75405c;line-height:2;font-size:14px}
-@media(max-width:560px){.wish-box{padding:24px 17px}.wish-box p{font-size:14px}.vip-card{padding:20px}}
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+  min-height:100vh;
+  background:linear-gradient(135deg,#ffb6d9,#f7c4ff,#ffc1d5);
+  font-family:Georgia,serif;
+  overflow-x:hidden;
+  color:#8b2456;
+}
+
+.cover{
+  position:fixed;
+  inset:0;
+  z-index:10;
+  background:linear-gradient(145deg,#ff65ad,#e88bdf,#ffb5d4);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:25px;
+  transition:transform 1.5s ease,opacity 1s ease;
+}
+
+.cover.open{
+  transform:translateY(-110%);
+  opacity:0;
+  pointer-events:none;
+}
+
+.cover-box{
+  padding:35px 22px;
+  width:100%;
+  max-width:360px;
+  border:2px solid #fff;
+  border-radius:30px;
+  background:#ffffff30;
+  box-shadow:0 0 35px #fff9;
+}
+
+.cover h1{
+  font-size:32px;
+  color:white;
+  margin:15px 0;
+  text-shadow:0 3px 10px #b52c75;
+}
+
+.cover p{color:white;font-size:16px}
+
+.open-btn{
+  margin-top:25px;
+  padding:15px 28px;
+  border:2px solid white;
+  border-radius:50px;
+  background:#fff;
+  color:#e04491;
+  font-size:17px;
+  font-weight:bold;
+  cursor:pointer;
+  box-shadow:0 5px 20px #a52a6c55;
+  animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+  50%{transform:scale(1.07)}
+}
+
+.container{
+  width:90%;
+  max-width:650px;
+  margin:auto;
+  padding:35px 0;
+  text-align:center;
+}
+
+.heading{
+  color:#c22c7b;
+  font-size:30px;
+  margin:20px 0;
+  text-shadow:0 2px 8px white;
+}
+
+.card{
+  background:#ffffffa8;
+  border:1.5px solid white;
+  border-radius:22px;
+  padding:23px 18px;
+  margin:22px 0;
+  box-shadow:0 8px 25px #c94b9450;
+  opacity:0;
+  transform:translateY(35px);
+  transition:1s ease;
+}
+
+.card.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+.card h2{
+  color:#d52b83;
+  margin-bottom:14px;
+  font-size:23px;
+}
+
+.card p{
+  font-size:17px;
+  line-height:1.9;
+  color:#92315f;
+}
+
+.heart{
+  position:fixed;
+  bottom:-30px;
+  color:#ff4d9b;
+  pointer-events:none;
+  animation:float 5s linear forwards;
+  z-index:2;
+}
+
+@keyframes float{
+  to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+
+.footer{
+  padding:30px 10px;
+  color:#bd3981;
+  font-size:19px;
+}
 </style>
 </head>
+
 <body>
-<nav><div class="wrap navin"><div class="brand">♡ Priyanshi's Day</div><div class="navlinks"><a href="#wish">Wish</a><a href="#shayari">Shayari</a><a href="#surprise">Surprise</a><a href="#photos">Photos</a></div></div></nav>
-<header class="hero"><div class="hero-content wrap">
-<div class="eyebrow">a little page full of love & memories</div>
-<div class="bears">🧸💗🧸　🦄✨</div>
-<h1>Happy Birthday<br>Priyanshi!</h1>
-<p class="subtitle">Aaj ka din sirf tumhare naam — pink skies, cute surprises, endless smiles aur dher saari khushiyan! 🌸</p>
-<div class="pills"><span class="pill">🎂 Birthday vibes</span><span class="pill">💗 Dudu Bubu mood</span><span class="pill">🦄 Magical wishes</span></div>
-<a class="btn" href="#wish" style="display:inline-block;text-decoration:none">Open your surprise ✨</a>
-</div></header>
-<section id="wish" class="vip-wish">
-<div class="wrap">
-<div class="vip-heading">💌 A LETTER JUST FOR YOU 💌</div>
-<h2 class="section-title vip-title">Dear Priyanshi ♡</h2>
-<div class="wish-box">
-<div class="wish-decoration">🎀 💗 🧸</div>
-<h2>To The Birthday Princess</h2>
-<p>
-Dear Priyanshi,
-<br><br>
-Aaj ka din bahut special hai, kyunki aaj ek bahut hi special insaan ka birthday hai. 🌸
-<br><br>
-Main dua karta hoon ki tumhari zindagi hamesha khushiyon, pyaar aur khoobsurat yaadon se bhari rahe. Tumhare har sapne ko ek nayi udaan mile aur tum apni life mein har woh mukaam haasil karo jiska tumne kabhi sapna dekha hai.
-<br><br>
-Tumhari smile hamesha aise hi bani rahe, tumhari aankhon mein hamesha naye sapne rahein aur tumhare har din mein kuch na kuch magical ho.
-<br><br>
-Thank you for being a beautiful part of my memories. Kuch moments hamesha special rehte hain, aur kuch log hamesha yaad rehte hain. 💗
-<br><br>
-<b>Happy Birthday, Priyanshi! 🎂</b>
-<br>
-May your life always sparkle like a sky full of stars. ✨
-</p>
-<div class="wish-sign">With lots of best wishes ♡</div>
-<div class="wish-decoration">🌷 💝 🌷</div>
+
+<div class="cover" id="cover">
+  <div class="cover-box">
+    <div style="font-size:55px">🎀💗🎀</div>
+    <h1>Special Surprise</h1>
+    <p>A little pink world made just for you ✨</p>
+    <button class="open-btn" onclick="openSurprise()">
+      🔔 OPEN YOUR SURPRISE 💌
+    </button>
+    <p style="margin-top:20px">Tap to unlock the happiness ♡</p>
+  </div>
 </div>
-</div>
-</section>
-<section id="shayari" class="vip-shayari">
-<div class="wrap">
-<div class="vip-heading">✨ WORDS FROM THE HEART ✨</div>
-<h2 class="section-title vip-title">15 Special Shayari For You 💗</h2>
-<p class="intro">Har lafz mein ek dua, har shayari mein ek khoobsurat ehsaas. 🌸</p>
-<div class="grid">
-<article class="shayari-card vip-card"><span class="tiny">♡ SPECIAL 01 ♡</span><h3>Teri Muskaan</h3><p>Teri muskaan se roshan har shaam ho jaaye,<br>Tera har khwaab haqeeqat ke naam ho jaaye.<br>Janamdin par bas itni si dua hai,<br>Teri zindagi khushiyon ke naam ho jaaye.</p></article>
-<article class="shayari-card vip-card"><span class="tiny">♡ SPECIAL 02 ♡</span><h3>Aaj Ka Din</h3><p>Aaj hawa bhi geet gunguna rahi hai,<br>Har kali tere liye muskur rahi hai.<br>Priyanshi, tera birthday itna pyara ho,<br>Jaise har dua tujhe gale laga rahi hai.</p></article>
-<article class="shayari-card vip-card"><span class="tiny">♡ SPECIAL 03 ♡</span><h3>Khushiyon Ki Baarish</h3><p>Tere aangan mein khushiyon ki baarish rahe,<br>Har din tere chehre par chamak rahe.<br>Gham tujhse hamesha door hi rahein,<br>Tere sapno ki duniya haseen rahe.</p></article>
-<article class="shayari-card vip-card"><span class="tiny">♡ SPECIAL 04 ♡</span><h3>Tu Sitaron Si</h3><p>Tu sitaron ki tarah chamakti rahe,<br>Har mushkil mein bhi hansti rahe.<br>Teri raahon mein phool hi phool khilein,<br>Tu apni manzil ko choomti rahe.</p></article>
-<article class="shayari-card vip-card"><span class="tiny">♡ SPECIAL 05 ♡</span><h3>Khoobsurat Yaadein</h3><p>Kuch pal dil ke kareeb ho jaate hain,<br>Kuch log yaadon mein reh jaate hain.<br>Teri har yaad ek gift jaisi hai,<br>Jo waqt ke saath aur khaas ho jaati hai.</p></article>
-<article class="shayari-card vip-card"><span class="tiny">♡ SPECIAL 06 ♡</span><h3>Ek Pyaari Si Dua</h3><p>Rab se bas yahi fariyaad hai,<br>Tere chehre par sada muskaan rahe.<br>Jo chahe tu, woh tujhe mil jaaye,<br>Teri duniya khushiyon se gulzaar rahe.</p></article>
-<article class="shayari-card vip-card"><span class="tiny">♡ SPECIAL 07 ♡</span><h3>Nayi Subah</h3><p>Har subah naya paighaam laaye,<br>Har shaam sukoon le aaye.<br>Teri zindagi ka har ek pal,<br>Pyaari si yaadon se saj jaaye.</p></article>
-<article class="shayari-card vip-card"><span class="tiny">♡ SPECIAL 08 ♡</span><h3>Queen Priyanshi</h3><p>Aaj ki queen ka andaaz niraala hai,<br>Teri smile ka jawaab nahi.<br>Birthday tera hai, jashn bhi tera,<br>Aaj tere jaisa koi khaas nahi.</p></article>
-<article class="shayari-card vip-card"><span class="tiny">♡ SPECIAL 09 ♡</span><h3>Tere Sapne</h3><p>Aankhon mein tere sapne hazaar rahein,<br>Un sapno ke saath hausle barkaraar rahein.<br>Tu rukna kabhi nahi, bas aage badhti rehna,<br>Tere kadmon mein khushiyon ki bahaar rahe.</p></article>
-<article class="shayari-card vip-card"><span class="tiny">♡ SPECIAL 10 ♡</span><h3>Birthday Wish</h3><p>Na chaand ki zaroorat, na taaron ki farmaish,<br>Tere liye dil se nikli ek pyaari si khwahish.<br>Hamesha khush rehna, hamesha muskurana,<br>Yahi hai meri birthday wali guzaarish.</p></article>
-<article class="shayari-card vip-card"><span class="tiny">♡ SPECIAL 11 ♡</span><h3>Yaadon Ka Gift</h3><p>Gift se zyada pyaari hoti hain yaadein,<br>Dil ke kareeb hoti hain kuch baatein.<br>Aaj ka din yaadgaar ban jaaye,<br>Aur saath rahein hasi ki saugaatein.</p></article>
-<article class="shayari-card vip-card"><span class="tiny">♡ SPECIAL 12 ♡</span><h3>Pink Magic</h3><p>Teri duniya mein pink si masti rahe,<br>Har din unicorn jaisi fantasy rahe.<br>Dudu-Bubu wali cuteness saath rahe,<br>Aur life mein khushiyon ki party rahe.</p></article>
-<article class="shayari-card vip-card"><span class="tiny">♡ SPECIAL 13 ♡</span><h3>Himmat</h3><p>Tu apne iraadon par yakeen rakhna,<br>Har naye kal se umeed rakhna.<br>Raaste chahe jaise bhi hon,<br>Apni roshni ko hamesha zinda rakhna.</p></article>
-<article class="shayari-card vip-card"><span class="tiny">♡ SPECIAL 14 ♡</span><h3>Birthday Magic</h3><p>Candles ki roshni, cake ki mithaas,<br>Apno ki hasi aur dher saara pyaar.<br>Priyanshi, tera din yaadgaar bane,<br>Har pal mein chhupi ho khushi khaas.</p></article>
-<article class="shayari-card vip-card"><span class="tiny">♡ SPECIAL 15 ♡</span><h3>Aakhri Dua</h3><p>Teri kahaani ke har panne par noor ho,<br>Tere dil mein hamesha sukoon ho.<br>Janamdin par itna sa paighaam hai,<br>Tu jaisi hai, waise hi hamesha kamaal ho.</p></article>
-</div>
-</div>
-</section>
-<section id="music"><div class="wrap"><h2 class="section-title">Birthday soundtrack 🎶</h2><p class="intro">Tumhara special song yahan hai. Browser ki policy ki wajah se sound ke liye ek baar play button dabana pad sakta hai.</p>
-<div class="music"><span>🎵 Your birthday song</span><button class="btn" id="playSong">Play song with sound ♫</button><button class="btn secondary" id="pauseSong">Pause</button></div>
-<div style="max-width:560px;margin:16px auto 0"><div id="player"></div></div>
-</div></section>
-<section id="surprise"><div class="wrap"><h2 class="section-title">One last little surprise 🎁</h2><div class="surprise">
-<div class="bears">🐻‍❄️💞🐻　🦄🌈</div><h3 style="color:#b34c82">Priyanshi, this one's for you!</h3>
-<p>Ready for a secret birthday message?</p><button class="btn" id="reveal">Open the surprise 💝</button>
-<div class="hidden-message" id="secret">✨ Surprise! ✨<br><br>May your days be soft like pink clouds, bright like stars and sweet like birthday cake. Har din tumhe koi nayi wajah mile smile karne ki. Apne dreams ko chase karna, apni value yaad rakhna aur kabhi apni sparkle mat khona. <br><br><b>Lots of best wishes for you, Priyanshi! 🎂💗</b></div>
-</div></div></section>
-<section id="photos">
-<div class="wrap">
-<h2 class="section-title">Secret Memories 🎁💗</h2>
-<p class="intro">Priyanshi, har gift ke andar ek special memory chhupi hai. Tap to open! 🧸</p>
-<div class="gallery">
-<button class="photo" onclick="openMemory(1)">
-<div class="cover">🎁<br><small>Tap to open</small></div>
-<span>Secret Memory 01 ♡</span>
-</button>
-<button class="photo" onclick="openMemory(2)">
-<div class="cover">🎀<br><small>Tap to open</small></div>
-<span>Secret Memory 02 ♡</span>
-</button>
-<button class="photo" onclick="openMemory(3)">
-<div class="cover">💝<br><small>Tap to open</small></div>
-<span>Secret Memory 03 ♡</span>
-</button>
-<button class="photo" onclick="openMemory(4)">
-<div class="cover">🧸<br><small>Tap to open</small></div>
-<span>Secret Memory 04 ♡</span>
-</button>
-<button class="photo" onclick="openMemory(5)">
-<div class="cover">🌸<br><small>Tap to open</small></div>
-<span>Secret Memory 05 ♡</span>
-</button>
-<button class="photo" onclick="openMemory(6)">
-<div class="cover">🎂<br><small>Tap to open</small></div>
-<span>Secret Memory 06 ♡</span>
-</button>
-<button class="photo" onclick="openMemory(7)">
-<div class="cover">🦄<br><small>Tap to open</small></div>
-<span>Secret Memory 07 ♡</span>
-</button>
-<button class="photo" onclick="openMemory(8)">
-<div class="cover">💗<br><small>Tap to open</small></div>
-<span>Secret Memory 08 ♡</span>
-</button>
-<button class="photo" onclick="openMemory(9)">
-<div class="cover">✨<br><small>Tap to open</small></div>
-<span>Secret Memory 09 ♡</span>
-</button>
-<button class="photo" onclick="openMemory(10)">
-<div class="cover">💌<br><small>Tap to open</small></div>
-<span>Secret Memory 10 ♡</span>
-</button>
-</div>
-</div>
-</section>
-<div class="modal" id="memoryModal">
-<button class="close" onclick="closeMemory()">×</button>
-<div style="text-align:center;color:white">
-<img id="memoryImage" alt="Special birthday memory">
-<h2 id="memoryText">A special memory 💗</h2>
-<p>Every picture has a beautiful story! 🌸</p>
-</div>
-</div>
-<footer>Made with lots of pink wishes for Priyanshi ♡<br><small>Have the sweetest birthday ever! 🧁</small></footer>
+
+<main class="container">
+
+  <div style="font-size:45px">🎂💖🦋</div>
+  <h1 class="heading">Happy Birthday! 💗</h1>
+
+  <section class="card">
+    <h2>💌 A Special Wish</h2>
+    <p>
+      May your life always be filled with happiness,
+      beautiful memories, endless smiles and lots of love.
+      Keep shining like the brightest star! ✨
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>🌷 Beautiful Shayari</h2>
+    <p>
+      तेरी मुस्कान से रोशन हर शाम रहे,<br>
+      तेरे चेहरे पर हमेशा खुशियों का नाम रहे।<br>
+      हर ख्वाब तेरा हकीकत बन जाए,<br>
+      तेरी जिंदगी में खुशियों का पैगाम रहे। 💗
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>🧸 A Little Happiness</h2>
+    <p>
+      कुछ लोग जिंदगी में बहुत खास होते हैं,<br>
+      उनकी यादें हमेशा दिल के पास होते हैं।<br>
+      खुश रहना हमेशा, मुस्कुराते रहना,<br>
+      क्योंकि तुम्हारी खुशी के अपने अलग एहसास होते हैं। 💕
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>💖 Another Wish</h2>
+    <p>
+      तुम्हारे हर दिन में नई रोशनी हो,<br>
+      हर पल में प्यारी सी खुशी हो।<br>
+      जो भी चाहो वो तुम्हें मिल जाए,<br>
+      तुम्हारी दुनिया खुशियों से भरी हो। 🌸
+    </p>
+  </section>
+
+  <!-- अपनी पुरानी Shayari और Wishes यहाँ भी जोड़ सकती हो -->
+
+  <div class="footer">
+    Made with Love & Pink Magic 💗<br>
+    Forever Special 🎀
+  </div>
+
+</main>
+
 <script>
-const videoId="U2QNhsAgIIE";
-let playerReady=false, player;
-function loadYT(){if(window.YT&&window.YT.Player){player=new YT.Player('player',{height:'0',width:'0',videoId,playerVars:{playsinline:1,rel:0},events:{onReady:()=>playerReady=true}});}}
-const tag=document.createElement('script');tag.src="https://www.youtube.com/iframe_api";document.head.appendChild(tag);
-window.onYouTubeIframeAPIReady=loadYT;
-document.getElementById('playSong').onclick=()=>{if(playerReady)player.unMute(),player.setVolume(75),player.playVideo();else window.open("https://youtu.be/U2QNhsAgIIE?si=fPoir_54Fo_R4Dut","_blank");};
-document.getElementById('pauseSong').onclick=()=>{if(playerReady)player.pauseVideo();};
-document.getElementById('reveal').onclick=()=>{document.getElementById('secret').classList.toggle('show'); confetti();};
-function confetti(){const icons=['💗','✨','🌸','🦄','💫','🎀'];for(let i=0;i<34;i++){let s=document.createElement('span');s.className='sparkle';s.textContent=icons[Math.floor(Math.random()*icons.length)];s.style.left=Math.random()*100+'vw';s.style.animationDelay=Math.random()*.8+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),3600);}}
-function openMemory(number) {
-document.getElementById("memoryImage").src="./priyanshi_"+String(number).padStart(2,"0")+".jpg";
-document.getElementById("memoryText").innerText="Surprise Memory "+number+" 💗";
-document.getElementById("memoryModal").classList.add("open");
+function openSurprise(){
+
+  const cover=document.getElementById("cover");
+
+  // Bell sound
+  try{
+    const audio=new(window.AudioContext||window.webkitAudioContext)();
+    const oscillator=audio.createOscillator();
+    const gain=audio.createGain();
+
+    oscillator.type="sine";
+    oscillator.frequency.setValueAtTime(880,audio.currentTime);
+    oscillator.frequency.exponentialRampToValueAtTime(440,audio.currentTime+0.5);
+
+    gain.gain.setValueAtTime(0.2,audio.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001,audio.currentTime+1);
+
+    oscillator.connect(gain);
+    gain.connect(audio.destination);
+    oscillator.start();
+    oscillator.stop(audio.currentTime+1);
+  }catch(e){}
+
+  cover.classList.add("open");
+
+  setTimeout(()=>{
+    document.querySelectorAll(".card").forEach((card,i)=>{
+      setTimeout(()=>card.classList.add("show"),i*500);
+    });
+  },700);
+
+  // Floating hearts
+  setInterval(()=>{
+    const heart=document.createElement("div");
+    heart.className="heart";
+    heart.innerHTML=["💗","💕","💖","✨","🌸"][Math.floor(Math.random()*5)];
+    heart.style.left=Math.random()*95+"%";
+    heart.style.fontSize=(15+Math.random()*20)+"px";
+    document.body.appendChild(heart);
+    setTimeout(()=>heart.remove(),5000);
+  },450);
 }
-function closeMemory() { document.getElementById("memoryModal").classList.remove("open"); }
-document.getElementById("memoryModal").onclick=e=>{if(e.target.id==="memoryModal")closeMemory();};
-setTimeout(confetti,900);
 </script>
-</body></html>
+
+</body>
+</html>
