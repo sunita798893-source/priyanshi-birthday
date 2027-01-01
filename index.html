@@ -37,6 +37,11 @@ footer{text-align:center;padding:30px 10px 45px;color:#9c5c7b} .sparkle{position
 @keyframes fall{from{transform:translateY(-30px) rotate(0);opacity:1}to{transform:translateY(105vh) rotate(260deg);opacity:0}}
 .modal{display:none;position:fixed;inset:0;background:#2d1029e8;z-index:20;place-items:center;padding:20px} .modal.open{display:grid} .modal img{max-width:95vw;max-height:85vh;border-radius:16px;border:4px solid white} .close{position:absolute;top:16px;right:20px;background:white;border:0;border-radius:50%;width:42px;height:42px;font-size:22px;cursor:pointer}
 @media(max-width:560px){nav a{margin-left:7px;font-size:.78rem}.navlinks{display:flex;flex-wrap:wrap;justify-content:flex-end}.hero{min-height:80vh}section{padding:43px 0}}
+.cover { width:100%; height:100%; display:grid; place-content:center; text-align:center; font-size:65px; background:linear-gradient(135deg,#ffb8d8,#e8caff); color:white; }
+.cover small { font-size:14px; font-weight:bold; }
+.photo { min-height:190px; }
+#memoryModal { z-index:100; }
+#memoryImage { width:auto; height:auto; max-width:85vw; max-height:65vh; object-fit:contain; }
 </style>
 </head>
 <body>
@@ -77,23 +82,60 @@ footer{text-align:center;padding:30px 10px 45px;color:#9c5c7b} .sparkle{position
 </div></div></section>
 <section id="photos">
 <div class="wrap">
-<h2 class="section-title">Our little memory gallery 📸</h2>
-<p class="intro">Har photo ek alag yaad hai. Kisi photo par tap karke use bada dekho. 💞</p>
+<h2 class="section-title">Secret Memories 🎁💗</h2>
+<p class="intro">Priyanshi, har gift ke andar ek special memory chhupi hai. Tap to open! 🧸</p>
 <div class="gallery">
-<button class="photo" data-full="./priyanshi_01.jpg"><img src="./priyanshi_01.jpg" loading="lazy" alt="Memory 1"><span>memory 01 ♡</span></button>
-<button class="photo" data-full="./priyanshi_02.jpg"><img src="./priyanshi_02.jpg" loading="lazy" alt="Memory 2"><span>memory 02 ♡</span></button>
-<button class="photo" data-full="./priyanshi_03.jpg"><img src="./priyanshi_03.jpg" loading="lazy" alt="Memory 3"><span>memory 03 ♡</span></button>
-<button class="photo" data-full="./priyanshi_04.jpg"><img src="./priyanshi_04.jpg" loading="lazy" alt="Memory 4"><span>memory 04 ♡</span></button>
-<button class="photo" data-full="./priyanshi_05.jpg"><img src="./priyanshi_05.jpg" loading="lazy" alt="Memory 5"><span>memory 05 ♡</span></button>
-<button class="photo" data-full="./priyanshi_06.jpg"><img src="./priyanshi_06.jpg" loading="lazy" alt="Memory 6"><span>memory 06 ♡</span></button>
-<button class="photo" data-full="./priyanshi_07.jpg"><img src="./priyanshi_07.jpg" loading="lazy" alt="Memory 7"><span>memory 07 ♡</span></button>
-<button class="photo" data-full="./priyanshi_08.jpg"><img src="./priyanshi_08.jpg" loading="lazy" alt="Memory 8"><span>memory 08 ♡</span></button>
-<button class="photo" data-full="./priyanshi_09.jpg"><img src="./priyanshi_09.jpg" loading="lazy" alt="Memory 9"><span>memory 09 ♡</span></button>
-<button class="photo" data-full="./priyanshi_10.jpg"><img src="./priyanshi_10.jpg" loading="lazy" alt="Memory 10"><span>memory 10 ♡</span></button>
+<button class="photo" onclick="openMemory(1)">
+<div class="cover">🎁<br><small>Tap to open</small></div>
+<span>Secret Memory 01 ♡</span>
+</button>
+<button class="photo" onclick="openMemory(2)">
+<div class="cover">🎀<br><small>Tap to open</small></div>
+<span>Secret Memory 02 ♡</span>
+</button>
+<button class="photo" onclick="openMemory(3)">
+<div class="cover">💝<br><small>Tap to open</small></div>
+<span>Secret Memory 03 ♡</span>
+</button>
+<button class="photo" onclick="openMemory(4)">
+<div class="cover">🧸<br><small>Tap to open</small></div>
+<span>Secret Memory 04 ♡</span>
+</button>
+<button class="photo" onclick="openMemory(5)">
+<div class="cover">🌸<br><small>Tap to open</small></div>
+<span>Secret Memory 05 ♡</span>
+</button>
+<button class="photo" onclick="openMemory(6)">
+<div class="cover">🎂<br><small>Tap to open</small></div>
+<span>Secret Memory 06 ♡</span>
+</button>
+<button class="photo" onclick="openMemory(7)">
+<div class="cover">🦄<br><small>Tap to open</small></div>
+<span>Secret Memory 07 ♡</span>
+</button>
+<button class="photo" onclick="openMemory(8)">
+<div class="cover">💗<br><small>Tap to open</small></div>
+<span>Secret Memory 08 ♡</span>
+</button>
+<button class="photo" onclick="openMemory(9)">
+<div class="cover">✨<br><small>Tap to open</small></div>
+<span>Secret Memory 09 ♡</span>
+</button>
+<button class="photo" onclick="openMemory(10)">
+<div class="cover">💌<br><small>Tap to open</small></div>
+<span>Secret Memory 10 ♡</span>
+</button>
 </div>
 </div>
 </section>
-<div class="modal" id="modal"><button class="close" id="close">×</button><img id="modalImg" alt="Expanded birthday memory"></div>
+<div class="modal" id="memoryModal">
+<button class="close" onclick="closeMemory()">×</button>
+<div style="text-align:center;color:white">
+<img id="memoryImage" alt="Special birthday memory">
+<h2 id="memoryText">A special memory 💗</h2>
+<p>Every picture has a beautiful story! 🌸</p>
+</div>
+</div>
 <footer>Made with lots of pink wishes for Priyanshi ♡<br><small>Have the sweetest birthday ever! 🧁</small></footer>
 <script>
 const videoId="U2QNhsAgIIE";
@@ -105,9 +147,13 @@ document.getElementById('playSong').onclick=()=>{if(playerReady)player.unMute(),
 document.getElementById('pauseSong').onclick=()=>{if(playerReady)player.pauseVideo();};
 document.getElementById('reveal').onclick=()=>{document.getElementById('secret').classList.toggle('show'); confetti();};
 function confetti(){const icons=['💗','✨','🌸','🦄','💫','🎀'];for(let i=0;i<34;i++){let s=document.createElement('span');s.className='sparkle';s.textContent=icons[Math.floor(Math.random()*icons.length)];s.style.left=Math.random()*100+'vw';s.style.animationDelay=Math.random()*.8+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),3600);}}
-document.querySelectorAll('.photo').forEach(b=>b.onclick=()=>{document.getElementById('modalImg').src=b.dataset.full;document.getElementById('modal').classList.add('open');});
-document.getElementById('close').onclick=()=>document.getElementById('modal').classList.remove('open');
-document.getElementById('modal').onclick=e=>{if(e.target.id==='modal')e.currentTarget.classList.remove('open')};
+function openMemory(number) {
+document.getElementById("memoryImage").src="./priyanshi_"+String(number).padStart(2,"0")+".jpg";
+document.getElementById("memoryText").innerText="Surprise Memory "+number+" 💗";
+document.getElementById("memoryModal").classList.add("open");
+}
+function closeMemory() { document.getElementById("memoryModal").classList.remove("open"); }
+document.getElementById("memoryModal").onclick=e=>{if(e.target.id==="memoryModal")closeMemory();};
 setTimeout(confetti,900);
 </script>
 </body></html>
