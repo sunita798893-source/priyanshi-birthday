@@ -25,22 +25,17 @@ section{padding:58px 0} .section-title{text-align:center;font-size:clamp(1.8rem,
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 .shayari-card{background:#fffdfd;border:1px solid #f6c9df;border-radius:22px;padding:20px;box-shadow:0 10px 25px #a94c7810;transition:.2s}
 .shayari-card:hover{transform:translateY(-4px)} .shayari-card h3{color:#c34e88;margin:12px 0 8px} .shayari-card p{line-height:1.8;margin:0;white-space:normal} .tiny{font-size:.7rem;color:#bd79a0;letter-spacing:1px;font-weight:800}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}
-.photo{border:4px solid white;padding:0;background:white;border-radius:18px;overflow:hidden;box-shadow:0 8px 25px #8b45651a;cursor:pointer;position:relative;aspect-ratio:3/4}
-.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s} .photo:hover img{transform:scale(1.05)}
-.photo span{position:absolute;bottom:0;left:0;right:0;padding:9px;background:linear-gradient(transparent,#51233dbb);color:white;text-align:left;font-size:.78rem;font-weight:700}
 .surprise{background:linear-gradient(130deg,#f9cce3,#e8d5ff);border-radius:28px;padding:30px;text-align:center;max-width:800px;margin:auto;border:1px solid white}
 .hidden-message{display:none;background:#fff;border-radius:20px;padding:22px;margin-top:18px;line-height:1.8;animation:pop .4s ease} .hidden-message.show{display:block}
 @keyframes pop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
 .music{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;background:#fff9;border:1px solid #f6c9df;border-radius:22px;padding:18px}
 footer{text-align:center;padding:30px 10px 45px;color:#9c5c7b} .sparkle{position:fixed;pointer-events:none;z-index:10;animation:fall 2.8s linear forwards;font-size:20px}
 @keyframes fall{from{transform:translateY(-30px) rotate(0);opacity:1}to{transform:translateY(105vh) rotate(260deg);opacity:0}}
-.modal{display:none;position:fixed;inset:0;background:#2d1029e8;z-index:20;place-items:center;padding:20px} .modal.open{display:grid} .modal img{max-width:95vw;max-height:85vh;border-radius:16px;border:4px solid white} .close{position:absolute;top:16px;right:20px;background:white;border:0;border-radius:50%;width:42px;height:42px;font-size:22px;cursor:pointer}
 @media(max-width:560px){nav a{margin-left:7px;font-size:.78rem}.navlinks{display:flex;flex-wrap:wrap;justify-content:flex-end}.hero{min-height:80vh}section{padding:43px 0}}
 </style>
 </head>
 <body>
-<nav><div class="wrap navin"><div class="brand">♡ Priyanshi's Day</div><div class="navlinks"><a href="#wish">Wish</a><a href="#shayari">Shayari</a><a href="#photos">Photos</a><a href="#surprise">Surprise</a></div></div></nav>
+<nav><div class="wrap navin"><div class="brand">♡ Priyanshi's Day</div><div class="navlinks"><a href="#wish">Wish</a><a href="#shayari">Shayari</a><a href="#surprise">Surprise</a></div></div></nav>
 <header class="hero"><div class="hero-content wrap">
 <div class="eyebrow">a little page full of love & memories</div>
 <div class="bears">🧸💗🧸　🦄✨</div>
@@ -66,16 +61,6 @@ footer{text-align:center;padding:30px 10px 45px;color:#9c5c7b} .sparkle{position
 <article class="shayari-card"><span class="tiny">✦ 13 / 15</span><h3>Himmat</h3><p>Tu apne iraadon par yakeen rakhna,<br>Har naye kal se umeed rakhna.<br>Raaste chahe jaise bhi hon,<br>Apni roshni ko hamesha zinda rakhna.</p></article>
 <article class="shayari-card"><span class="tiny">✦ 14 / 15</span><h3>Birthday magic</h3><p>Candles ki roshni, cake ki mithaas,<br>Doston ki hasi aur apno ka saath.<br>Priyanshi, tera din yaadgaar bane,<br>Har pal mein chhupi ho khushi khaas.</p></article>
 <article class="shayari-card"><span class="tiny">✦ 15 / 15</span><h3>Aakhri dua</h3><p>Teri kahaani ke har panne par noor ho,<br>Tere dil mein kabhi na koi fitoor-e-gham ho.<br>Janamdin par itna sa paighaam hai,<br>Tu jaisi hai, waise hi hamesha kamaal ho.</p></article></div></div></section>
-<section id="photos"><div class="wrap"><h2 class="section-title">Our little memory gallery 📸</h2><p class="intro">Har photo ek alag yaad hai. Kisi photo par tap karke use bada dekho. 💞</p><div class="gallery"><button class="photo" data-full="photos/priyanshi_01.jpg" aria-label="Open Priyanshi photo 1"><img src="photos/priyanshi_01.jpg" loading="lazy" alt="Priyanshi birthday memory 1"><span>memory 01 ♡</span></button>
-<button class="photo" data-full="photos/priyanshi_02.jpg" aria-label="Open Priyanshi photo 2"><img src="photos/priyanshi_02.jpg" loading="lazy" alt="Priyanshi birthday memory 2"><span>memory 02 ♡</span></button>
-<button class="photo" data-full="photos/priyanshi_03.jpg" aria-label="Open Priyanshi photo 3"><img src="photos/priyanshi_03.jpg" loading="lazy" alt="Priyanshi birthday memory 3"><span>memory 03 ♡</span></button>
-<button class="photo" data-full="photos/priyanshi_04.jpg" aria-label="Open Priyanshi photo 4"><img src="photos/priyanshi_04.jpg" loading="lazy" alt="Priyanshi birthday memory 4"><span>memory 04 ♡</span></button>
-<button class="photo" data-full="photos/priyanshi_05.jpg" aria-label="Open Priyanshi photo 5"><img src="photos/priyanshi_05.jpg" loading="lazy" alt="Priyanshi birthday memory 5"><span>memory 05 ♡</span></button>
-<button class="photo" data-full="photos/priyanshi_06.jpg" aria-label="Open Priyanshi photo 6"><img src="photos/priyanshi_06.jpg" loading="lazy" alt="Priyanshi birthday memory 6"><span>memory 06 ♡</span></button>
-<button class="photo" data-full="photos/priyanshi_07.jpg" aria-label="Open Priyanshi photo 7"><img src="photos/priyanshi_07.jpg" loading="lazy" alt="Priyanshi birthday memory 7"><span>memory 07 ♡</span></button>
-<button class="photo" data-full="photos/priyanshi_08.jpg" aria-label="Open Priyanshi photo 8"><img src="photos/priyanshi_08.jpg" loading="lazy" alt="Priyanshi birthday memory 8"><span>memory 08 ♡</span></button>
-<button class="photo" data-full="photos/priyanshi_09.jpg" aria-label="Open Priyanshi photo 9"><img src="photos/priyanshi_09.jpg" loading="lazy" alt="Priyanshi birthday memory 9"><span>memory 09 ♡</span></button>
-<button class="photo" data-full="photos/priyanshi_10.jpg" aria-label="Open Priyanshi photo 10"><img src="photos/priyanshi_10.jpg" loading="lazy" alt="Priyanshi birthday memory 10"><span>memory 10 ♡</span></button></div></div></section>
 <section id="music"><div class="wrap"><h2 class="section-title">Birthday soundtrack 🎶</h2><p class="intro">Tumhara special song yahan hai. Browser ki policy ki wajah se sound ke liye ek baar play button dabana pad sakta hai.</p>
 <div class="music"><span>🎵 Your birthday song</span><button class="btn" id="playSong">Play song with sound ♫</button><button class="btn secondary" id="pauseSong">Pause</button></div>
 <div style="max-width:560px;margin:16px auto 0"><div id="player"></div></div>
@@ -86,7 +71,6 @@ footer{text-align:center;padding:30px 10px 45px;color:#9c5c7b} .sparkle{position
 <div class="hidden-message" id="secret">✨ Surprise! ✨<br><br>May your days be soft like pink clouds, bright like stars and sweet like birthday cake. Har din tumhe koi nayi wajah mile smile karne ki. Apne dreams ko chase karna, apni value yaad rakhna aur kabhi apni sparkle mat khona. <br><br><b>Lots of best wishes for you, Priyanshi! 🎂💗</b></div>
 </div></div></section>
 <footer>Made with lots of pink wishes for Priyanshi ♡<br><small>Have the sweetest birthday ever! 🧁</small></footer>
-<div class="modal" id="modal"><button class="close" id="close">×</button><img id="modalImg" alt="Expanded birthday memory"></div>
 <script>
 const videoId="U2QNhsAgIIE";
 let playerReady=false, player;
@@ -97,9 +81,6 @@ document.getElementById('playSong').onclick=()=>{if(playerReady)player.unMute(),
 document.getElementById('pauseSong').onclick=()=>{if(playerReady)player.pauseVideo();};
 document.getElementById('reveal').onclick=()=>{document.getElementById('secret').classList.toggle('show'); confetti();};
 function confetti(){const icons=['💗','✨','🌸','🦄','💫','🎀'];for(let i=0;i<34;i++){let s=document.createElement('span');s.className='sparkle';s.textContent=icons[Math.floor(Math.random()*icons.length)];s.style.left=Math.random()*100+'vw';s.style.animationDelay=Math.random()*.8+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),3600);}}
-document.querySelectorAll('.photo').forEach(b=>b.onclick=()=>{document.getElementById('modalImg').src=b.dataset.full;document.getElementById('modal').classList.add('open');});
-document.getElementById('close').onclick=()=>document.getElementById('modal').classList.remove('open');
-document.getElementById('modal').onclick=e=>{if(e.target.id==='modal')e.currentTarget.classList.remove('open')};
 setTimeout(confetti,900);
 </script>
 </body></html>
